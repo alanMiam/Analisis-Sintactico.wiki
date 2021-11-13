@@ -9,5 +9,6 @@ Lugar geográfico: [lugar, longitud, latitud, valor boleano]
 compañeros de la unidad de aprendizaje: [nombre, apellido paterno, apellido materno, edad, sexo,valor boleeano] 
 Equipo liguilla mx[equipo, posicion, valor boleano ]).
 ![Funcionamiento](https://www.deviantart.com/mimiplusone/art/Imagen1-897833413)
+[Imagen](https://www.deviantart.com/mimiplusone/art/Imagen1-897833413)
 
 
