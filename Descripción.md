@@ -8,6 +8,6 @@ Las cuales tienen la siguiente composición:
 Lugar geográfico: [lugar, longitud, latitud, valor boleano] 
 compañeros de la unidad de aprendizaje: [nombre, apellido paterno, apellido materno, edad, sexo,valor boleeano] 
 Equipo liguilla mx[equipo, posicion, valor boleano ]).
-
+![Funcionamiento](https://drive.google.com/file/d/1IYLoE0U0Y6i6b5QpJHEjYw3LOHUElkNq/view?usp=sharing)
 
 
