@@ -1,0 +1,2 @@
+Realizar el análisis de las sentencias requiere del conocimiento de la estructura de la misma y los caracteres que son necesarios para conformarla.
+Utilizar librerías es indispensable para añadir funciones que de realizarlas uno mismo serían muy complejas y tardadas de realizar.
